@@ -1,0 +1,110 @@
+
+.container-fluid {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.card {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.tabla-scroll {
+  width: 100%;
+  max-height: 65vh;
+  overflow-y: auto;
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.tabla-scroll .table {
+  width: 100%;
+  margin-bottom: 0;
+  table-layout: fixed;
+}
+
+.tabla-scroll thead {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.tabla-scroll thead th {
+  background-color: #212529;
+  color: white;
+}
+
+.tabla-scroll th,
+.tabla-scroll td {
+  padding: 12px 8px;
+  font-size: 13px;
+  overflow-wrap: break-word;
+  vertical-align: middle;
+}
+
+h2 {
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .tabla-scroll {
+    max-height: 60vh;
+  }
+
+  .tabla-scroll .table {
+    min-width: 650px;
+  }
+}
+
+
+
+.tabla-container,
+.contenedor-tabla,
+.table-container {
+  background: #111322 !important;
+  border: 1px solid #292d43 !important;
+  border-radius: 14px !important;
+  padding: 18px !important;
+  color: #f1f5f9 !important;
+  box-shadow: 0 8px 25px #00000030;
+}
+
+
+.tabla-container h3,
+.contenedor-tabla h3,
+.table-container h3,
+.tabla-container p,
+.contenedor-tabla p,
+.table-container p {
+  color: #e2e8f0 !important;
+}
+
+
+.tabla-scroll,
+.table-responsive {
+  background: #101321 !important;
+  border: 1px solid #34304b !important;
+  border-radius: 10px !important;
+  overflow-x: auto;
+}
+
+
+.tabla-container *,
+.contenedor-tabla *,
+.table-container * {
+  scrollbar-color: #8138c5 #15182a;
+}
+
+.tabla-container table,
+.contenedor-tabla table,
+.table-container table {
+  background: #101321 !important;
+  color: #e2e8f0 !important;
+  margin-bottom: 0 !important;
+}

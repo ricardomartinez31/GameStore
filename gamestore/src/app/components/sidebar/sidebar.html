@@ -1,0 +1,65 @@
+
+<aside class="sidebar">
+
+  <div class="brand">
+    <div class="brand-icon">
+      <i class="bi bi-controller"></i>
+    </div>
+    <div class="brand-text">
+      <h2>GAME<span>STORE</span></h2>
+      <small>GAMING MANAGEMENT</small>
+    </div>
+  </div>
+
+  <div class="menu-label">MENÚ PRINCIPAL</div>
+
+  <nav class="nav-menu">
+
+    <a routerLink="/" routerLinkActive="active"
+       [routerLinkActiveOptions]="{exact: true}" class="nav-link">
+      <i class="bi bi-grid-1x2-fill"></i>
+      <span>Dashboard</span>
+    </a>
+
+    <a routerLink="/videojuegos" routerLinkActive="active" class="nav-link">
+      <i class="bi bi-controller"></i>
+      <span>Videojuegos</span>
+    </a>
+
+    <a routerLink="/clientes" routerLinkActive="active" class="nav-link">
+      <i class="bi bi-people-fill"></i>
+      <span>Clientes</span>
+    </a>
+
+    <div class="menu-label ventas-label">GESTIÓN DE VENTAS</div>
+
+    <a routerLink="/ventas" routerLinkActive="active" class="nav-link">
+      <i class="bi bi-cart-fill"></i>
+      <span>Nueva venta</span>
+    </a>
+
+    <a routerLink="/historial" routerLinkActive="active" class="nav-link">
+      <i class="bi bi-clock-history"></i>
+      <span>Historial</span>
+    </a>
+
+  </nav>
+
+  <div class="sidebar-bottom">
+    <div class="user-card">
+      <div class="user-avatar">
+        <i class="bi bi-person-fill"></i>
+      </div>
+
+      <div class="user-info">
+        <strong>Administrador</strong>
+        <small>Panel de control</small>
+      </div>
+
+      <i class="bi bi-shield-check verified"></i>
+    </div>
+
+    <div class="version">GAMESTORE · SYSTEM</div>
+  </div>
+
+</aside>

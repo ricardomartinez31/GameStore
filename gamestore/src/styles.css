@@ -1,0 +1,289 @@
+
+body {
+  margin: 0;
+  background-color: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  flex-shrink: 0;
+}
+
+.sidebar .nav-link {
+  color: #adb5bd;
+  padding: 12px;
+  display: block;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background-color: #6c42d8;
+  color: white;
+}
+
+.sidebar i {
+  margin-right: 10px;
+}
+
+
+/* =================================
+   GAMESTORE - TABLAS GAMER
+================================= */
+
+.table,
+table {
+  width: 100%;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: #101321 !important;
+  color: #e2e8f0 !important;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+
+.table thead th,
+table thead th {
+  background: #1b1d32 !important;
+  color: #c4b5fd !important;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 16px !important;
+  border-bottom: 1px solid #34304b !important;
+  border-top: none !important;
+  white-space: nowrap;
+}
+
+.table tbody td,
+table tbody td {
+  background: #101321 !important;
+  color: #e2e8f0 !important;
+  font-size: 13px;
+  padding: 15px 16px !important;
+  border-bottom: 1px solid #25283b !important;
+  vertical-align: middle;
+}
+
+.table tbody tr:nth-child(even) td,
+table tbody tr:nth-child(even) td {
+  background: #15182a !important;
+}
+
+/* EFECTO HOVER */
+.table tbody tr:hover td,
+table tbody tr:hover td {
+  background: #24203a !important;
+  transition: background 0.2s ease;
+}
+
+.table tbody tr:last-child td,
+table tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+
+.table small,
+table small {
+  color: #a5acc2 !important;
+}
+
+
+.table input,
+.table select,
+table input,
+table select {
+  background: #0b0d18 !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #34304b !important;
+  border-radius: 7px;
+}
+
+.table .sin-datos,
+table .sin-datos {
+  color: #a5acc2 !important;
+  background: #101321 !important;
+  text-align: center;
+  padding: 30px !important;
+}
+
+.tabla-scroll,
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #292d43;
+  border-radius: 12px;
+  background: #101321;
+}
+
+
+.tabla-scroll::-webkit-scrollbar,
+.table-responsive::-webkit-scrollbar {
+  height: 7px;
+}
+
+.tabla-scroll::-webkit-scrollbar-thumb,
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #7135a8;
+  border-radius: 10px;
+}
+
+
+.estado-venta.completada {
+  background: #123b2a;
+  color: #86efac !important;
+  border: 1px solid #166534;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .table,
+  table {
+    min-width: 600px;
+  }
+
+  .table thead th,
+  table thead th,
+  .table tbody td,
+  table tbody td {
+    padding: 12px !important;
+  }
+}
+
+
+
+
+.page-content .card,
+.page-content .card-body,
+.page-content .bg-white {
+  background: #111322 !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #292d43 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 25px #00000030;
+}
+
+.page-content .card *,
+.page-content .card-body * {
+  color: inherit;
+}
+
+.page-content .card h1,
+.page-content .card h2,
+.page-content .card h3,
+.page-content .card p,
+.page-content .card strong {
+  color: #f1f5f9 !important;
+}
+
+.page-content .table-responsive,
+.page-content .tabla-scroll {
+  background: #101321 !important;
+  border: 1px solid #34304b !important;
+  border-radius: 10px;
+}
+
+/* FONDO DE TABLAS */
+.page-content table {
+  background: #101321 !important;
+}
+
+
+/* =====================================
+   GAMESTORE - SUBTÍTULOS NEÓN GLOBALES
+===================================== */
+
+.page-content h1 + p,
+.page-content h2 + p,
+.page-content h3 + p,
+.page-content .subtitulo,
+.page-content .subtitulo-gamer,
+.page-content .descripcion,
+.page-content .encabezado p,
+.page-content .panel-header p {
+  color: #c4b5fd !important;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-shadow:
+    0 0 5px #a855f7,
+    0 0 12px #9333ea90,
+    0 0 20px #7c3aed55;
+}
+
+
+/* =====================================
+   GAMESTORE - FORMULARIOS GAMER
+===================================== */
+
+.page-content input,
+.page-content textarea,
+.page-content select,
+.page-content .form-control,
+.page-content .form-select {
+  background-color: #15182a !important;
+  color: #ffffff !important;
+  border: 1px solid #393452 !important;
+  border-radius: 8px !important;
+  padding: 11px 13px !important;
+  font-size: 14px !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+}
+
+.page-content input,
+.page-content textarea {
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #c084fc !important;
+}
+
+.page-content input::placeholder,
+.page-content textarea::placeholder {
+  color: #9298b0 !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #9298b0 !important;
+}
+
+.page-content input:focus,
+.page-content textarea:focus,
+.page-content select:focus,
+.page-content .form-control:focus,
+.page-content .form-select:focus {
+  background-color: #19172d !important;
+  color: #ffffff !important;
+  border-color: #a855f7 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px #9333ea30 !important;
+}
+
+.page-content select option {
+  background: #15182a !important;
+  color: #ffffff !important;
+}
+
+.page-content label {
+  color: #d8b4fe !important;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.page-content .form-text {
+  color: #a5acc2 !important;
+}
+
+.page-content input:disabled,
+.page-content textarea:disabled,
+.page-content select:disabled {
+  background: #25283b !important;
+  color: #9298b0 !important;
+  -webkit-text-fill-color: #9298b0 !important;
+}
+
+

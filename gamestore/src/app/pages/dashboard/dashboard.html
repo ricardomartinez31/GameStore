@@ -1,0 +1,145 @@
+
+<div class="dashboard">
+
+  <div class="encabezado">
+    <div>
+      <h1>Dashboard</h1>
+      <p>Resumen general de tu tienda de videojuegos</p>
+    </div>
+
+    <button class="btn-actualizar" (click)="actualizar()">
+      ↻ Actualizar
+    </button>
+  </div>
+
+  <div *ngIf="cargando" class="estado">
+    Cargando información...
+  </div>
+
+  <div *ngIf="!cargando">
+
+    <div *ngIf="error" class="mensaje-error">
+      {{ error }}
+    </div>
+
+    <div class="estadisticas">
+
+      <div class="tarjeta">
+        <div class="icono morado">🎮</div>
+        <div>
+          <span>Videojuegos</span>
+          <h2>{{ videojuegos.length }}</h2>
+          <small>Registrados en el sistema</small>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono azul">👥</div>
+        <div>
+          <span>Clientes</span>
+          <h2>{{ clientes.length }}</h2>
+          <small>Clientes registrados</small>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono verde">🛒</div>
+        <div>
+          <span>Ventas</span>
+          <h2>{{ ventas.length }}</h2>
+          <small>{{ ventasCompletadas }} completadas</small>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono naranja">💰</div>
+        <div>
+          <span>Ingresos registrados</span>
+          <h2>{{ ingresos | currency:'USD' }}</h2>
+          <small>Total acumulado de ventas</small>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="contenido-dashboard">
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Últimas ventas</h3>
+            <p>Movimientos recientes de la tienda</p>
+          </div>
+        </div>
+
+        <div class="tabla-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Cliente</th>
+                <th>Fecha</th>
+                <th>Total</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr *ngFor="let venta of ultimasVentas">
+                <td>#{{ venta.id }}</td>
+                <td>Cliente {{ venta.id_gamer }}</td>
+                <td>{{ venta.fecha | date:'dd/MM/yyyy' }}</td>
+                <td>{{ venta.total | currency:'USD' }}</td>
+                <td>
+                  <span class="estado-venta"
+                    [class.completada]="venta.estado === 'completada'">
+                    {{ venta.estado }}
+                  </span>
+                </td>
+              </tr>
+
+              <tr *ngIf="ventas.length === 0">
+                <td colspan="5" class="sin-datos">
+                  No hay ventas registradas
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Inventario bajo</h3>
+            <p>Videojuegos con 5 unidades o menos</p>
+          </div>
+          <span class="contador">{{ juegosBajoStock.length }}</span>
+        </div>
+
+        <div class="inventario-lista">
+
+          <div class="producto" *ngFor="let juego of juegosBajoStock">
+            <div class="producto-icono">🎮</div>
+
+            <div class="producto-info">
+              <strong>{{ juego.nombre }}</strong>
+              <small>{{ juego.plataforma }}</small>
+            </div>
+
+            <span class="stock">
+              {{ juego.stock }} unidades
+            </span>
+          </div>
+
+          <div *ngIf="juegosBajoStock.length === 0" class="sin-datos">
+            Todo el inventario tiene existencias suficientes
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+
+  </div>
+</div>
