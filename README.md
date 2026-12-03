@@ -2,7 +2,7 @@
 
 ## Descripción del proyecto
 
-GameTown es una plataforma web orientada a la gestión de videojuegos y sus operaciones comerciales. El sistema permite administrar y consultar información relacionada con los juegos disponibles, los usuarios registrados, las ventas realizadas y el historial de transacciones.
+GameStore es una plataforma web orientada a la gestión de videojuegos y sus operaciones comerciales. El sistema permite administrar y consultar información relacionada con los juegos disponibles, los usuarios registrados, las ventas realizadas y el historial de transacciones.
 
 La aplicación se encuentra conectada a una API, que permite el intercambio y procesamiento de información entre los diferentes componentes del sistema.
 
